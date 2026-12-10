@@ -1,8 +1,12 @@
 {
  "qualifying": [
+  "crvusd",
   "first-digital-usd",
+  "ripple-usd",
+  "societe-generale-forge-eurcv",
   "sofiusd",
   "usd-coin",
-  "usd1-wlfi"
+  "usd1-wlfi",
+  "ylds"
  ]
 }
